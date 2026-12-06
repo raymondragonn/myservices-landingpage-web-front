@@ -1,27 +1,28 @@
 # PageMyServices
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
+Landing page to offer my freelance web development services: intro, services, why me, projects, results, testimonials, FAQ and a "book a call" form that sends the lead by email through a small PHP back end.
 
-## Development server
+**Category:** Personal · Freelance services landing page
+**Status:** Completed
+**Stack:** Angular 16 · TypeScript · SCSS · Bootstrap 5 · AOS
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+The back end lives in [BackPageMyServices](https://github.com/raymondragonn/BackPageMyServices).
 
-## Code scaffolding
+## Features
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Single-page landing built from section components: header, intro, about, services, why me, projects, results, testimonials, FAQ, book a call and footer.
+- Scroll animations with AOS.
+- "Book a call" reactive form (name, email, how they found me, budget, website goal, current website, comments) posted as JSON to the PHP API.
+- Notification service for submit feedback.
 
-## Build
+## Getting started
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Requirements: Node.js and the Angular CLI 16. Run the back end (BackPageMyServices) on a PHP server for the form to work.
 
-## Running unit tests
+```bash
+npm install
+npm start          # ng serve, http://localhost:4200
+npm run build      # production build into dist/
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+The API URL is set in `src/env/env.ts` (`apiLocal`); switch it to your local PHP endpoint (for example `http://localhost/BackPageMyServices/index.php`) during development.
